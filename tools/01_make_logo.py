@@ -150,7 +150,7 @@ def draw_africa(ax, cx, cy, height, line=LINE, lake="#9CC8DF", hi=None):
 
 malawi = afr_c[afr_c.ISO_A3 == "MWI"].geometry.iloc[0]
 TAG = "History and economics of Africa, told with real data"
-SUB = "Maps  ·  Data  ·  Sources on screen"
+SUB = "Data  ·  Facts  ·  Figures"
 
 
 def cover(W, H_, name, safe_w, safe_h, map_h, map_dx, mono_h, left=None):
