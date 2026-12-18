@@ -41,7 +41,7 @@ stories = [
  {"slug": "lake-malawi", "date": "2026-12-18", "kicker": "Geography · Economy",
   "title": "Lake Malawi: the lake that breaks records",
   "summary": "Shared by three countries, 706 metres deep with a floor below sea level, up to a thousand fish species, and a border still in dispute. Every number comes from published data.",
-  "youtube_id": None, "facebook_url": None, "reel": "assets/video/lake-malawi-reel.mp4",
+  "youtube_id": "EKkGxV7Dq9g", "facebook_url": None, "reel": "assets/video/lake-malawi-reel.mp4",
   "length": "11:55", "reel_length": "1:18",
   "facts": [["29,600 km²", "surface area, larger than Rwanda"], ["706 m", "deep; the floor lies 232 m below sea level"],
             ["8,400 km³", "about 3× the water of Lake Victoria"], ["~1,000", "fish species (upper estimate)"],
