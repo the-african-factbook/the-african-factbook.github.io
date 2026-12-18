@@ -1,0 +1,206 @@
+{
+ "slug": "lake-malawi",
+ "date": "2026-12-18",
+ "kicker": "Geography · Economy",
+ "title": "Lake Malawi: the lake that breaks records",
+ "summary": "Shared by three countries, 706 metres deep with a floor below sea level, up to a thousand fish species, and a border still in dispute. Every number comes from published data.",
+ "youtube_id": null,
+ "facebook_url": null,
+ "reel": "assets/video/lake-malawi-reel.mp4",
+ "length": "11:55",
+ "reel_length": "1:18",
+ "facts": [
+  [
+   "29,600 km²",
+   "surface area, larger than Rwanda"
+  ],
+  [
+   "706 m",
+   "deep; the floor lies 232 m below sea level"
+  ],
+  [
+   "8,400 km³",
+   "about 3× the water of Lake Victoria"
+  ],
+  [
+   "~1,000",
+   "fish species (upper estimate)"
+  ],
+  [
+   "≥95%",
+   "of its water lost in megadroughts 135,000–75,000 years ago"
+  ],
+  [
+   "70%+",
+   "of the animal protein Malawians eat comes from lake fish"
+  ]
+ ],
+ "chapters": [
+  {
+   "t": "0:00",
+   "title": "Lake Malawi"
+  },
+  {
+   "t": "0:35",
+   "title": "Three countries, one lake"
+  },
+  {
+   "t": "1:51",
+   "title": "Born in a crack in Africa"
+  },
+  {
+   "t": "2:54",
+   "title": "Deeper than it looks"
+  },
+  {
+   "t": "3:41",
+   "title": "An ocean of fresh water"
+  },
+  {
+   "t": "4:24",
+   "title": "A lake that never mixes"
+  },
+  {
+   "t": "4:55",
+   "title": "The time it almost vanished"
+  },
+  {
+   "t": "5:34",
+   "title": "More fish species than any lake"
+  },
+  {
+   "t": "6:53",
+   "title": "Lake of Stars: five dates"
+  },
+  {
+   "t": "7:42",
+   "title": "Where is the border?"
+  },
+  {
+   "t": "8:37",
+   "title": "Malawian islands in Mozambican water"
+  },
+  {
+   "t": "9:07",
+   "title": "The lake that feeds a nation"
+  },
+  {
+   "t": "10:16",
+   "title": "A lake that rises and falls"
+  },
+  {
+   "t": "11:24",
+   "title": "Recap"
+  }
+ ],
+ "sources": [
+  {
+   "text": "ILEC World Lake Database: Lake Malawi/Nyasa (AFR-13), Lake Victoria (AFR-05)",
+   "url": "https://wldb.ilec.or.jp/Lake/AFR-13"
+  },
+  {
+   "text": "Bootsma & Jorgensen (2005) Lake Malawi/Nyasa experience and lessons learned brief, ILEC LBMI",
+   "url": "https://iwlearn.net/documents/6000"
+  },
+  {
+   "text": "IUCN (2019) Freshwater biodiversity in the Lake Malawi/Nyasa/Niassa catchment",
+   "url": "https://portals.iucn.org/library/sites/library/files/documents/RL-2019-001-En.pdf"
+  },
+  {
+   "text": "IUCN Red List update (Nov 2018)",
+   "url": "https://iucn.org/news/species/201811/fin-whale-mountain-gorilla-recovering-thanks-conservation-action-iucn-red-list"
+  },
+  {
+   "text": "UNESCO World Heritage Centre: Lake Malawi National Park",
+   "url": "https://whc.unesco.org/en/list/289/"
+  },
+  {
+   "text": "Britannica: Lake Nyasa; Likoma Island",
+   "url": null
+  },
+  {
+   "text": "CIA World Factbook: Rwanda, Burundi (areas)",
+   "url": null
+  },
+  {
+   "text": "Cohen et al. (2007) PNAS 104:16422",
+   "url": "https://doi.org/10.1073/pnas.0703873104"
+  },
+  {
+   "text": "Scholz et al. (2007) PNAS 104:16416",
+   "url": "https://doi.org/10.1073/pnas.0703874104"
+  },
+  {
+   "text": "Lyons et al. (2015) PNAS 112:15568",
+   "url": "https://doi.org/10.1073/pnas.1512864112"
+  },
+  {
+   "text": "Ivory et al. (2016) PNAS 113:11895",
+   "url": "https://doi.org/10.1073/pnas.1611028113"
+  },
+  {
+   "text": "British Geological Survey (2009) Malawi brochure",
+   "url": "https://nora.nerc.ac.uk/id/eprint/8683/"
+  },
+  {
+   "text": "Kottelat & Freyhof (2007) Handbook of European Freshwater Fishes",
+   "url": null
+  },
+  {
+   "text": "Svardal et al. (2020) Mol. Biol. Evol. 37:1100",
+   "url": "https://doi.org/10.1093/molbev/msz294"
+  },
+  {
+   "text": "Malinsky et al. (2018) Nat. Ecol. Evol. 2:1940",
+   "url": "https://doi.org/10.1038/s41559-018-0717-x"
+  },
+  {
+   "text": "Livingstone (1865) Narrative of an Expedition to the Zambesi",
+   "url": "https://www.gutenberg.org/ebooks/2519"
+  },
+  {
+   "text": "UK Treaty Series No. 64 (1962), Nyasaland–Mozambique frontier agreement (1954)",
+   "url": null
+  },
+  {
+   "text": "Mahony et al. (2014) Where Politics Borders Law, NZCHRL Working Paper 21",
+   "url": null
+  },
+  {
+   "text": "RUSI (10 May 2023) Lake Malawi or Lake Nyasa?",
+   "url": "https://rusi.org"
+  },
+  {
+   "text": "FAO (2023) Malawi fisheries brief",
+   "url": "https://www.fao.org/3/cc7629en/cc7629en.pdf"
+  },
+  {
+   "text": "FAO FishStat via World Bank WDI (ER.FSH.CAPT.MT)",
+   "url": null
+  },
+  {
+   "text": "World Bank (13 Sep 2024) Rising water levels in Lake Malawi",
+   "url": "https://blogs.worldbank.org/en/nasikiliza/unpacking-the-buzz-on-rising-water-levels-lake-malawi-afe-0924"
+  },
+  {
+   "text": "Bhave et al. (2020) J. Hydrology 584:124671",
+   "url": null
+  },
+  {
+   "text": "EGENCO company profile; The Nation (27 Feb 2026); Nyasa Times (19 May 2026)",
+   "url": null
+  },
+  {
+   "text": "Maps: Natural Earth; Copernicus DEM GLO-90 (© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the EU and ESA); OCHA COD-AB Malawi (CC BY-IGO); © OpenStreetMap contributors (ODbL)",
+   "url": null
+  },
+  {
+   "text": "Photos (Wikimedia Commons): Nkhata Bay (Avi Alpert, CC BY-SA 2.0); cichlids (Lars Plougmann, CC BY 2.0); usipa (TimCowley, CC BY-SA 4.0)",
+   "url": null
+  },
+  {
+   "text": "Own calculations: disputed area (equidistance line from the Natural Earth shoreline), litres per person, floor depth below sea level",
+   "url": null
+  }
+ ]
+}

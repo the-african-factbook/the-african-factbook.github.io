@@ -1,0 +1,13 @@
+{
+ "name": "The African Factbook",
+ "tagline": "History and economics of Africa, told with real data",
+ "intro": "Short reels and longer documentaries about Africa's past and present, built from maps, satellite images and published statistics, with every source on screen.",
+ "about": "The African Factbook tells the history and economics of Africa through data: real maps, satellite imagery and published statistics, with every claim sourced. We start in Malawi and will cover the whole continent.",
+ "base_url": "https://emmanueltolani12.github.io/the-african-factbook/",
+ "year": 2026,
+ "social": {
+  "youtube": {"handle": "@TheAfricanFactbook", "url": "https://www.youtube.com/@TheAfricanFactbook"},
+  "facebook": {"handle": "The African Factbook", "url": "https://www.facebook.com/TheAfricanFactbook"},
+  "x": {"handle": "@AfricanFactbook", "url": "https://x.com/AfricanFactbook"}
+ }
+}
