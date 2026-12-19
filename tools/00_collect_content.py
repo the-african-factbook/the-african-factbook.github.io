@@ -28,9 +28,9 @@ def sources(md_path, start="SOURCES"):
     return out
 
 
-def chapters(key):
+def chapters(key, fname="chapters.txt"):
     out = []
-    for line in (CH / "output" / key / "chapters.txt").read_text(encoding="utf-8").splitlines():
+    for line in (CH / "output" / key / fname).read_text(encoding="utf-8").splitlines():
         if line.strip():
             t, title = line.split(" ", 1)
             out.append({"t": t, "title": title})
@@ -51,13 +51,14 @@ stories = [
  {"slug": "kamuzu-banda", "date": "2026-12-18", "kicker": "History · Wealth",
   "title": "Kamuzu Banda's will: who got what?",
   "summary": "Malawi's first president left an estate valued at US$319.5 million in 1999. The will, the beneficiaries, the state lodges he willed away, and a farm the Supreme Court returned to the family who lost it, mapped.",
-  "youtube_id": None, "facebook_url": None, "reel": "assets/video/kamuzu-banda-reel.mp4",
-  "length": "13:38", "reel_length": "1:44",
+  "youtube_id": "4y_T1hGQWhE", "facebook_url": "https://www.facebook.com/reel/1113034598448241",
+  "reel": "assets/video/kamuzu-banda-reel.mp4",
+  "length": "10:41", "reel_length": "1:26",
   "facts": [["$319.5m", "estate value, 31 Aug 1999 (≈ $645m in 2026 dollars)"], ["12%", "of Malawi's GDP in 1999"],
             ["499,999", "of 500,000 Press Holdings shares held by Banda in 1970"], ["42.48%", "of Press Corporation owned by Press Trust (2025)"],
             ["35 / 20 / 17 / 10 / 18", "% split of business capital in the will copy"], ["5 Nov 2026", "Supreme Court: Tichitenji farm belongs to the Kaphwiti family"]],
-  "chapters": chapters("banda_long"),
-  "sources": sources("output/banda_upload_texts.md")},
+  "chapters": chapters("banda_long", "chapters_smooth.txt"),
+  "sources": sources("output/banda_long/upload_youtube_smooth.md")},
 ]
 for s in stories:
     (ROOT / "content" / "stories" / f"{s['slug']}.json").write_text(json.dumps(s, indent=1, ensure_ascii=False), encoding="utf-8")
